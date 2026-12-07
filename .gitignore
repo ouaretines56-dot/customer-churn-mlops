@@ -1,0 +1,14 @@
+# Environnements et cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.ipynb_checkpoints/
+venv/
+env/
+
+# Données et tracking MLflow local
+data/*.csv
+mlruns/
+mlartifacts/
+plots/
